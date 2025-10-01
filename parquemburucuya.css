@@ -1,0 +1,37 @@
+body {
+	background-color: green; 
+}
+h1 {
+	color: mediumvioletred;
+	background-color: white;
+	font-size:60px;
+	font-family: "caprasino", serif;	
+	margin: 50px;
+	padding: 30px;
+	}
+	*{margin: 0;
+		padding:0;}
+nav {
+
+	background-color:#333;
+}
+	
+	ul  {
+		list-style-type: none;
+		display: flex;
+		justify-content: space-around;
+		padding: 0;
+	}
+	li{
+		margin: 0;
+		padding:10px;
+	}
+	a  {
+		text-decoration: none;
+		color: #fff;
+	
+	}
+	li:hover {
+		transition: 250ms;
+	background-color:#000000;
+	}  
